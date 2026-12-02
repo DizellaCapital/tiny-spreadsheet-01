@@ -1,7 +1,7 @@
-import*as fs from'node:fs';
+import fs from'node:fs';
 const{MAKEFUN_INPUT_DIR:I='/input',MAKEFUN_OUTPUT_DIR:O='/output'}=process.env;
-const E={};for(const c of['#DIV/0!','#VALUE!','#REF!','#NAME?','#N/A','#NUM!','#CIRC!'])E[c]={e:c};
-const D0=E['#DIV/0!'],V0=E['#VALUE!'],R0=E['#REF!'],N0=E['#NAME?'],A0=E['#N/A'],U0=E['#NUM!'];
+const E={};['#DIV/0!','#VALUE!','#REF!','#NAME?','#N/A','#NUM!','#CIRC!'].forEach(c=>E[c]={e:c});
+const U0=E['#NUM!'],A0=E['#N/A'],N0=E['#NAME?'],R0=E['#REF!'],V0=E['#VALUE!'],D0=E['#DIV/0!'];
 const e=v=>v?.e;
 const fn=x=>isFinite(x)?x:U0;
 const M=-2209161600000;
